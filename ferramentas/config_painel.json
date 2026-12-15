@@ -1,0 +1,83 @@
+{
+  "feriados": {
+    "2026-12-25": "Natal (feriado nacional)"
+  },
+  "metas": {
+    "MATRIZ": 3100000,
+    "FILIAL": 1200000
+  },
+  "grupos": {
+    "CORPORATIVO": {
+      "share": 0.65,
+      "nomes": [
+        "SABRINA",
+        "MURILO",
+        "MARLON",
+        "MICHELL",
+        "MAURO"
+      ],
+      "rotulo": "SABRINA · MURILO · MARLON · MICHELL · MAURO",
+      "cor": "#bc8cff",
+      "grad": [
+        "#7c3aed",
+        "#bc8cff"
+      ]
+    },
+    "URIEL": {
+      "share": 0.14,
+      "nomes": [
+        "URIEL"
+      ],
+      "cor": "#58a6ff",
+      "grad": [
+        "#1f6feb",
+        "#58a6ff"
+      ]
+    },
+    "TIAGO": {
+      "share": 0.14,
+      "nomes": [
+        "TIAGO"
+      ],
+      "cor": "#3fb950",
+      "grad": [
+        "#238636",
+        "#3fb950"
+      ]
+    },
+    "CAIO": {
+      "share": 0.05,
+      "nomes": [
+        "CAIO"
+      ],
+      "cor": "#56d4ce",
+      "grad": [
+        "#0d9488",
+        "#56d4ce"
+      ]
+    },
+    "OUTROS": {
+      "share": 0.02,
+      "nomes": [],
+      "rotulo": "VANSUL · CA · IDERLEI · MARCELO HOPPE",
+      "cor": "#8b949e",
+      "grad": [
+        "#484f58",
+        "#8b949e"
+      ]
+    }
+  },
+  "apelidos_clientes": {
+    "AC COMERCIAL IMPORTADORA E EXPORTADORA LTDA": "AC COMERCIAL IMP. E EXP. LTDA",
+    "BRAFT DO BRASIL INDUSTRIA IMPORTACAO E EXPORTACAO LTDA": "BRAFT DO BRASIL IMP. E EXP.",
+    "BSG BIJOU BRASIL COMERCIO VAREJISTA LTDA CD": "BSG BIJOU BRASIL COM. VAREJISTA",
+    "WINWIN TEXTILCOMERCIO E IMPORTACAO LTDA": "WINWIN TEXTIL COM. E IMP. LTDA",
+    "TECADI ARMAZENS GERAIS LTDA(ITAIPAVA)": "TECADI ARMAZENS GERAIS (ITAIPAVA)",
+    "VENDEMMIA COMERCIO INTERNACIONAL LTDA": "VENDEMMIA COM. INTERNACIONAL",
+    "HERCULES EQUIPAMENTOS DE PROTECAO LTDA": "HERCULES EQUIPAMENTOS DE PROT.",
+    "MULTISUL ATACADO E COM DE MAT DE CONST LTDA": "MULTISUL ATACADO MAT. CONST.",
+    "ABRAHAN INDUSTRIA DE ESPECIARIAS EIRELI": "ABRAHAN IND. DE ESPECIARIAS",
+    "SKO COMERCIO IMPORTACAO E EXPORTACAO DE CALCADOS LTDA": "SKO COM. IMP. EXP. CALCADOS",
+    "FORTE TRANSPORTES DO BRASIL LTDA": "FORTE TRANSPORTES DO BRASIL"
+  }
+}
