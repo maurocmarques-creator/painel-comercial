@@ -274,4 +274,5 @@ def main():
     print("gerado:", out, "| ate", dd(ate), "| MATRIZ", pct(un["MATRIZ"]["p"]), "FILIAL", pct(un["FILIAL"]["p"]), "| NFs", n_tot)
 
 
-main()
+if __name__ == "__main__":
+    main()
